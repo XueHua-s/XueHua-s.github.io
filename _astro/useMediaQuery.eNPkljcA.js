@@ -1,1 +1,0 @@
-import{u}from"./index.DcwIk8S_.js";function e(r){return u(r,!1)}const s="(max-width: 992px)";function n(){return e(s)}function o(){return e("(prefers-reduced-motion: reduce)")}export{s as T,o as a,n as u};
